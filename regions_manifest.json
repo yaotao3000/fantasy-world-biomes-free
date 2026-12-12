@@ -1,0 +1,111 @@
+{
+  "version": "2.0.0",
+  "edition": "Free Starter",
+  "map_size": [
+    1600,
+    900
+  ],
+  "regions": [
+    {
+      "id": "01_elven_forest",
+      "name": "Elderfall",
+      "climate": [
+        "temperate",
+        "woodland",
+        "river"
+      ],
+      "lore": "The elves collect no toll on the high bridges. Instead, each traveller must tell the river a secret.",
+      "png": "Unity_Unreal_PNG/scenes/1920x1080_png/01_elven_forest.png",
+      "jpg": "RenPy_Web_JPG/scenes/1920x1080_jpg/01_elven_forest.jpg",
+      "cards": {
+        "named": "cards/600x900_region_cards/01_elven_forest.png",
+        "blank_title": "cards/600x900_region_cards/blank_title/01_elven_forest.png",
+        "art_only": "cards/600x900_region_cards/art_only/01_elven_forest.png"
+      },
+      "banner": "thumbnails/640x360_ui_banners/01_elven_forest.png",
+      "badge": "Map_Icons_SVG_PNG/Landmarks/png/01_elven_forest_256.png",
+      "svg": "Map_Icons_SVG_PNG/Landmarks/svg/01_elven_forest.svg",
+      "ambience": "Audio_WAV/01_leaves_and_brook.wav",
+      "map_xy": [
+        310,
+        348
+      ]
+    },
+    {
+      "id": "03_coastal_port",
+      "name": "Bellwind Quay",
+      "climate": [
+        "coastal",
+        "sunny",
+        "mediterranean"
+      ],
+      "lore": "The keeper lights the beacon at noon whenever a ship returns from a port erased from the charts.",
+      "png": "Unity_Unreal_PNG/scenes/1920x1080_png/03_coastal_port.png",
+      "jpg": "RenPy_Web_JPG/scenes/1920x1080_jpg/03_coastal_port.jpg",
+      "cards": {
+        "named": "cards/600x900_region_cards/03_coastal_port.png",
+        "blank_title": "cards/600x900_region_cards/blank_title/03_coastal_port.png",
+        "art_only": "cards/600x900_region_cards/art_only/03_coastal_port.png"
+      },
+      "banner": "thumbnails/640x360_ui_banners/03_coastal_port.png",
+      "badge": "Map_Icons_SVG_PNG/Landmarks/png/03_coastal_port_256.png",
+      "svg": "Map_Icons_SVG_PNG/Landmarks/svg/03_coastal_port.svg",
+      "ambience": "Audio_WAV/03_breakers_and_gulls.wav",
+      "map_xy": [
+        200,
+        599
+      ]
+    },
+    {
+      "id": "09_harvest_valley",
+      "name": "Amberbrook",
+      "climate": [
+        "temperate",
+        "farmland",
+        "river"
+      ],
+      "lore": "After the last sheaf is cut, the mill grinds all night. In the morning a map lies folded in the flour.",
+      "png": "Unity_Unreal_PNG/scenes/1920x1080_png/09_harvest_valley.png",
+      "jpg": "RenPy_Web_JPG/scenes/1920x1080_jpg/09_harvest_valley.jpg",
+      "cards": {
+        "named": "cards/600x900_region_cards/09_harvest_valley.png",
+        "blank_title": "cards/600x900_region_cards/blank_title/09_harvest_valley.png",
+        "art_only": "cards/600x900_region_cards/art_only/09_harvest_valley.png"
+      },
+      "banner": "thumbnails/640x360_ui_banners/09_harvest_valley.png",
+      "badge": "Map_Icons_SVG_PNG/Landmarks/png/09_harvest_valley_256.png",
+      "svg": "Map_Icons_SVG_PNG/Landmarks/svg/09_harvest_valley.svg",
+      "ambience": "Audio_WAV/09_mill_by_the_river.wav",
+      "map_xy": [
+        462,
+        542
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "id": "leaves_and_brook",
+      "name": "Leaves & brook",
+      "path": "Audio_WAV/01_leaves_and_brook.wav",
+      "loop": true
+    },
+    {
+      "id": "breakers_and_gulls",
+      "name": "Breakers & gulls",
+      "path": "Audio_WAV/03_breakers_and_gulls.wav",
+      "loop": true
+    },
+    {
+      "id": "mill_by_the_river",
+      "name": "Mill by the river",
+      "path": "Audio_WAV/09_mill_by_the_river.wav",
+      "loop": true
+    },
+    {
+      "id": "night_camp",
+      "name": "Night camp",
+      "path": "Audio_WAV/18_night_camp.wav",
+      "loop": true
+    }
+  ]
+}

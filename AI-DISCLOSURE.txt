@@ -1,0 +1,10 @@
+Gemini generated the 12 fantasy landscape illustrations in this collection.
+The publisher reviewed and selected each image by hand. Local processing
+preserved the supplied full-size PNGs and produced JPEG exports, portrait
+crops, frames, thumbnails and store layouts. The Free Starter contains
+three of these scenes as usable assets.
+
+AI assisted the vector designs, code, writing and procedural sound design.
+The WAV files were synthesized locally from filtered noise, oscillators,
+envelopes, resonators and simulated reflections. No field recordings,
+sample libraries or third-party music were used.
